@@ -30,7 +30,7 @@ install.packages("pander")
 install.packages("kableExtra")
 install.packages("tidyverse")
 install.packages("reticulate")
-webshot::install_phantomjs()
+install.packages("webshot2")  # requiere tener instalado Google Chrome o Microsoft Edge
 install.packages("magick")
 install.packages("ggrepel")
 install.packages("cowplot")
